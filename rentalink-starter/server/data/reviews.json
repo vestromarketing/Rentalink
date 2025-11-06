@@ -1,0 +1,18 @@
+[
+  {
+    "id": "r1",
+    "about": "landlord:l1",
+    "author": "tenant:u1",
+    "rating": 5,
+    "text": "Responsive and fair rent increases.",
+    "createdAt": "2025-10-02T10:00:00.000Z"
+  },
+  {
+    "id": "r2",
+    "about": "tenant:u2",
+    "author": "landlord:l1",
+    "rating": 5,
+    "text": "Left the place spotless and always on time with rent.",
+    "createdAt": "2025-08-11T12:00:00.000Z"
+  }
+]

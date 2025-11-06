@@ -1,0 +1,42 @@
+[
+  {
+    "id": "l1",
+    "title": "Bright 2\u2011bed Apartment near Riverside",
+    "city": "London",
+    "type": "Apartment",
+    "beds": 2,
+    "price": 1800,
+    "description": "South\u2011facing living room, balcony, 5 min walk to tube.",
+    "availability": {
+      "status": "upcoming",
+      "date": "2025-12-01"
+    },
+    "photos": []
+  },
+  {
+    "id": "l2",
+    "title": "Family House with Garden",
+    "city": "Manchester",
+    "type": "House",
+    "beds": 3,
+    "price": 1450,
+    "description": "Quiet street, schools nearby, driveway parking.",
+    "availability": {
+      "status": "available_now"
+    },
+    "photos": []
+  },
+  {
+    "id": "l3",
+    "title": "Studio in City Centre",
+    "city": "Birmingham",
+    "type": "Studio",
+    "beds": 1,
+    "price": 950,
+    "description": "Compact studio with modern kitchenette and large windows.",
+    "availability": {
+      "status": "available_now"
+    },
+    "photos": []
+  }
+]

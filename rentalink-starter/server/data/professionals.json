@@ -1,0 +1,23 @@
+[
+  {
+    "id": "p1",
+    "name": "BlueFix Plumbing",
+    "type": "Plumber",
+    "city": "London",
+    "rating": 4.8
+  },
+  {
+    "id": "p2",
+    "name": "SparkRight Electrics",
+    "type": "Electrician",
+    "city": "Manchester",
+    "rating": 4.7
+  },
+  {
+    "id": "p3",
+    "name": "Leaf & Lawns",
+    "type": "Gardener",
+    "city": "Birmingham",
+    "rating": 4.6
+  }
+]
